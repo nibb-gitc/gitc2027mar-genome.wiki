@@ -35,7 +35,6 @@
 #### 3. アノテーション
 - [機能アノテーション + オーソログ解析](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-1_homology.pdf)
 - [Gene Ontology](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-2_GO.pdf)
-  - 演習用データ（`~/gitc_genome/data/IU/3_go` 等に配置）: [goslim_generic.obo](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/goslim_generic.obo) / [lth.emapper.annotations](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/lth.emapper.annotations)
 
 #### 4. ゲノム情報の可視化
 - [ゲノムブラウザ概論](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/4-1_GITC2026Mar_Visualize_HO.pdf)
